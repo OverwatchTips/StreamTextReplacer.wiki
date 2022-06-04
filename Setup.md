@@ -14,19 +14,9 @@ Open the obs.json file, and start editing settings.
 * The address is the websocket address, likely to be "ws://localhost:4444".
 * WebSocket password is your password to access your websocket, if you set it to password protected.
 * Password protected indicates if your websocket is password protected.
-* Custom sources are where you add your sources that the application will replace placeholders in. Here is an example configuration file:
-`  "customSources" : [ {
-    "sourceName" : "Rating",
-    "text" : "%overtrack_rating%/%overtrack_peak_rating%"
-  },
-  {
-    "sourceName" : "Record",
-    "text" : "%overtrack_record%"
-  },
-  {
-    "sourceName" : "LastMatch",
-    "text" : "%overtrack_last_match%"
-  }]`
+* Custom sources are where you add your sources that the application will replace placeholders in. 
+
+Here is an example configuration file: https://pastebin.com/mEQJ6QT3
 After that, starting the application should work.
 
 ## Plugins
