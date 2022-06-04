@@ -21,6 +21,6 @@ After that, starting the application should work.
 
 ## Plugins
 You probably want to install plugins since the default installation contains no placeholders of its own.
-The only official plugin by now is OverTrack, which you can download for free.
+The only official plugin for now is OverTrack, which you can download for free.
 
 To install plugins, simply drop them in the plugins folder. If they need configuration, they'll create a folder there too.
